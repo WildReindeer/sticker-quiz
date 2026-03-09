@@ -1,6 +1,5 @@
 import Phaser from 'phaser';
 import { GAME_CONFIG } from './config';
-import BootScene from './scenes/BootScene';
 import MenuScene from './scenes/MenuScene';
 import QuizScene from './scenes/QuizScene';
 import ShopScene from './scenes/ShopScene';
@@ -32,7 +31,7 @@ const config = {
     mode: Phaser.Scale.FIT,
     autoCenter: Phaser.Scale.CENTER_BOTH
   },
-  scene: [BootScene, MenuScene, QuizScene, ShopScene, AlbumScene, ProfileScene]
+  scene: [MenuScene, QuizScene, ShopScene, AlbumScene, ProfileScene]
 };
 
 async function startGame() {
